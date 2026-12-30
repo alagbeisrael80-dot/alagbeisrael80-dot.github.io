@@ -1,1 +1,2 @@
 
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "io.github.alagbeisrael80.pdfpro",        "sha256_cert_fingerprints": ["BB:25:B5:30:A1:86:C8:6C:E3:BA:7C:E8:ED:78:9A:55:3E:E5:E1:BB:7B:0A:E8:D4:A8:27:21:C8:80:2A:77:64"]      }    }]
